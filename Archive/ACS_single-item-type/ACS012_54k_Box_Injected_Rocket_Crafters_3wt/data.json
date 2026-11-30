@@ -128,96 +128,92 @@
   ],
   "attachments": [
     {
-      "id": "1535167119015288913",
-      "name": "ACS012_54k_Tile-able_Box_Injected_Rocket_Crafter_D1.litematic",
-      "contentType": "unknown",
-      "url": "https://cdn.discordapp.com/attachments/1535167116095791175/1535167119015288913/54k_Tile-able_Box_Injected_Rocket_Crafter_D1.litematic?ex=6a76c74b&is=6a7575cb&hm=aec73daa9a66de785309aac2b45c1139842bb22bce1641a1e706ddea451b0f2b&",
-      "timestamp": 1786082762503,
+      "id": "1577022099250217142",
+      "name": "ACS012_ACS012_54k_Tile-able_Box_Injected_Rocket_Crafter_D1_v.1.1.litematic",
+      "url": "https://cdn.discordapp.com/attachments/1535167116095791175/1577022099250217142/ACS012_54k_Tile-able_Box_Injected_Rocket_Crafter_D1_v.1.1.litematic?ex=6b0f0bc8&is=6b0dba48&hm=4a810c4a0d95e3dfc44c79a85657f5c736f13fcf31cc72f5c7c45646a2e97c77&",
+      "timestamp": 1796061767233,
       "author": {
-        "type": "discord-in-guild",
+        "type": "discord-external",
         "id": "1350151607840411722",
         "username": "knoxelton",
-        "displayName": "Knoxelton",
-        "iconURL": "https://cdn.discordapp.com/avatars/1350151607840411722/1361fa0e3015af56ac0b53b81225c892.webp"
+        "iconURL": "https://cdn.discordapp.com/avatars/1350151607840411722/6a07afe45754b1134768a62517955a50.webp"
       },
-      "source": "MessageAttachment",
+      "source": "DirectUpload",
       "description": "",
-      "size": 2372,
+      "contentType": "unknown",
       "canDownload": true,
-      "hash": "30060a48b766852e9568bcf9d63b87b757c0a2af6add50261f1abfc8ddd2075f",
-      "path": "attachments/ACS012_54k_Tile-able_Box_Injected_Rocket_Crafter_D1.litematic",
+      "hash": "4e8480b5e55a17c4aa0810b5c3b1cf97a7514c5c58c5069b09efa2a4194d3d39",
+      "path": "attachments/ACS012_ACS012_54k_Tile-able_Box_Injected_Rocket_Crafter_D1_v.1.1.litematic",
+      "size": 2363,
+      "litematic": {
+        "size": "3x7x11",
+        "version": "1.21.11"
+      }
+    },
+    {
+      "id": "1577022189436272811",
+      "name": "ACS012_ACS012_54k_Tile-able_Box_Injected_Rocket_Crafter_D2_v1.1.litematic",
+      "url": "https://cdn.discordapp.com/attachments/1535167116095791175/1577022189436272811/ACS012_54k_Tile-able_Box_Injected_Rocket_Crafter_D2_v1.1.litematic?ex=6b0f0bdd&is=6b0dba5d&hm=4b9c23f33c86f89c5f7537432e20080ff843df9998358731649438afea117c69&",
+      "timestamp": 1796061788502,
+      "author": {
+        "type": "discord-external",
+        "id": "1350151607840411722",
+        "username": "knoxelton",
+        "iconURL": "https://cdn.discordapp.com/avatars/1350151607840411722/6a07afe45754b1134768a62517955a50.webp"
+      },
+      "source": "DirectUpload",
+      "description": "",
+      "contentType": "unknown",
+      "canDownload": true,
+      "hash": "99e95f862201d52008fafb735e1045855dcafacfc86f5972d62e7a4a3c48e9af",
+      "path": "attachments/ACS012_ACS012_54k_Tile-able_Box_Injected_Rocket_Crafter_D2_v1.1.litematic",
+      "size": 2503,
+      "litematic": {
+        "size": "3x7x11",
+        "version": "1.21.11"
+      }
+    },
+    {
+      "id": "1577022273964216381",
+      "name": "ACS012_ACS012_54k_Tile-able_Box_Injected_Rocket_Crafter_D3_v1.1.litematic",
+      "url": "https://cdn.discordapp.com/attachments/1535167116095791175/1577022273964216381/ACS012_54k_Tile-able_Box_Injected_Rocket_Crafter_D3_v1.1.litematic?ex=6b0f0bf1&is=6b0dba71&hm=589c911eaf49ffa9a6847ee04c7e1336698aaf267d51ec5ba2ad2ee2e202b761&",
+      "timestamp": 1796061808737,
+      "author": {
+        "type": "discord-external",
+        "id": "1350151607840411722",
+        "username": "knoxelton",
+        "iconURL": "https://cdn.discordapp.com/avatars/1350151607840411722/6a07afe45754b1134768a62517955a50.webp"
+      },
+      "source": "DirectUpload",
+      "description": "",
+      "contentType": "unknown",
+      "canDownload": true,
+      "hash": "db5fbf7dc8296fad177da94cf5c100e7d72421a3c6649452f06ac41e23960e20",
+      "path": "attachments/ACS012_ACS012_54k_Tile-able_Box_Injected_Rocket_Crafter_D3_v1.1.litematic",
+      "size": 2693,
       "litematic": {
         "size": "3x7x12",
         "version": "1.21.11"
       }
     },
     {
-      "id": "1535167119409418290",
-      "name": "ACS012_54k_Tile-able_Box_Injected_Rocket_Crafter_D2.litematic",
-      "contentType": "unknown",
-      "url": "https://cdn.discordapp.com/attachments/1535167116095791175/1535167119409418290/54k_Tile-able_Box_Injected_Rocket_Crafter_D2.litematic?ex=6a76c74b&is=6a7575cb&hm=4f26cb3f6a335f3fdcf731649cf198abeef20f83026377b00a6e5272b9fa57a3&",
-      "timestamp": 1786082762503,
+      "id": "1577022349646233642",
+      "name": "ACS012_ACS012_54k_Tile-able_Box_Injected_Rocket_Crafter_D123_v1.1.litematic",
+      "url": "https://cdn.discordapp.com/attachments/1535167116095791175/1577022349646233642/ACS012_54k_Tile-able_Box_Injected_Rocket_Crafter_D123_v1.1.litematic?ex=6b0f0c03&is=6b0dba83&hm=207973a8df7906649f8b74d49016e10494370caca386eea18f4e6221e2d8b7e3&",
+      "timestamp": 1796061825955,
       "author": {
-        "type": "discord-in-guild",
+        "type": "discord-external",
         "id": "1350151607840411722",
         "username": "knoxelton",
-        "displayName": "Knoxelton",
-        "iconURL": "https://cdn.discordapp.com/avatars/1350151607840411722/1361fa0e3015af56ac0b53b81225c892.webp"
+        "iconURL": "https://cdn.discordapp.com/avatars/1350151607840411722/6a07afe45754b1134768a62517955a50.webp"
       },
-      "source": "MessageAttachment",
+      "source": "DirectUpload",
       "description": "",
-      "size": 2505,
-      "canDownload": true,
-      "hash": "c5f29258b87d781c368a1cf5fdd5f52cadf4c38c570b9d0d1ed401587d5db04c",
-      "path": "attachments/ACS012_54k_Tile-able_Box_Injected_Rocket_Crafter_D2.litematic",
-      "litematic": {
-        "size": "3x7x12",
-        "version": "1.21.11"
-      }
-    },
-    {
-      "id": "1535167119799484527",
-      "name": "ACS012_54k_Tile-able_Box_Injected_Rocket_Crafter_D3.litematic",
       "contentType": "unknown",
-      "url": "https://cdn.discordapp.com/attachments/1535167116095791175/1535167119799484527/54k_Tile-able_Box_Injected_Rocket_Crafter_D3.litematic?ex=6a76c74b&is=6a7575cb&hm=99e6782be1bae81b08dcee8288e19299b0be09d714957ad392846d2df1cf7241&",
-      "timestamp": 1786082762503,
-      "author": {
-        "type": "discord-in-guild",
-        "id": "1350151607840411722",
-        "username": "knoxelton",
-        "displayName": "Knoxelton",
-        "iconURL": "https://cdn.discordapp.com/avatars/1350151607840411722/1361fa0e3015af56ac0b53b81225c892.webp"
-      },
-      "source": "MessageAttachment",
-      "description": "",
-      "size": 2704,
       "canDownload": true,
-      "hash": "aa8ce82f06d9a9d4b85fc629646b731b8605a8484878963e20691941eac38975",
-      "path": "attachments/ACS012_54k_Tile-able_Box_Injected_Rocket_Crafter_D3.litematic",
-      "litematic": {
-        "size": "3x7x12",
-        "version": "1.21.11"
-      }
-    },
-    {
-      "id": "1535167120218791946",
-      "name": "ACS012_54k_Tile-able_Box_Injected_Rocket_Crafter_D123.litematic",
-      "contentType": "unknown",
-      "url": "https://cdn.discordapp.com/attachments/1535167116095791175/1535167120218791946/54k_Tile-able_Box_Injected_Rocket_Crafter_D123.litematic?ex=6a76c74b&is=6a7575cb&hm=118ca1c27d37cb14f5aa2a5cd51f05c33c4332c573d843c00a376585bd89cd47&",
-      "timestamp": 1786082762503,
-      "author": {
-        "type": "discord-in-guild",
-        "id": "1350151607840411722",
-        "username": "knoxelton",
-        "displayName": "Knoxelton",
-        "iconURL": "https://cdn.discordapp.com/avatars/1350151607840411722/1361fa0e3015af56ac0b53b81225c892.webp"
-      },
-      "source": "MessageAttachment",
-      "description": "",
-      "size": 4136,
-      "canDownload": true,
-      "hash": "f9edff10080bb05fcafde7c1c809a37c702167c35502ab734ce5cef911e888a5",
-      "path": "attachments/ACS012_54k_Tile-able_Box_Injected_Rocket_Crafter_D123.litematic",
+      "hash": "5721a68cf58e79e71269f8da786f44b147ecd137a9379192c864da1e6ead67fe",
+      "path": "attachments/ACS012_ACS012_54k_Tile-able_Box_Injected_Rocket_Crafter_D123_v1.1.litematic",
+      "size": 4845,
       "litematic": {
         "size": "9x7x12",
         "version": "1.21.11"
@@ -255,9 +251,9 @@
       "1535616334165966910"
     ],
     "threadURL": "https://discord.com/channels/856232076252282890/1535616321813741708",
-    "uploadMessageId": "1535616319527981167"
+    "uploadMessageId": "1577022706807873556"
   },
   "archivedAt": 1786189860102,
-  "updatedAt": 1786189860102,
+  "updatedAt": 1796061911577,
   "num_comments": 0
 }

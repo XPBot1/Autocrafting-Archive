@@ -35,7 +35,7 @@ Tested in 1.21.11
 <img src="images/D3.png?raw=1" height="300px">
 
 ## Resources
-- [ACS012_54k_Tile-able_Box_Injected_Rocket_Crafter_D1.litematic](attachments/ACS012_54k_Tile-able_Box_Injected_Rocket_Crafter_D1.litematic): MC 1.21.11, Size 3x7x12 blocks
-- [ACS012_54k_Tile-able_Box_Injected_Rocket_Crafter_D2.litematic](attachments/ACS012_54k_Tile-able_Box_Injected_Rocket_Crafter_D2.litematic): MC 1.21.11, Size 3x7x12 blocks
-- [ACS012_54k_Tile-able_Box_Injected_Rocket_Crafter_D3.litematic](attachments/ACS012_54k_Tile-able_Box_Injected_Rocket_Crafter_D3.litematic): MC 1.21.11, Size 3x7x12 blocks
-- [ACS012_54k_Tile-able_Box_Injected_Rocket_Crafter_D123.litematic](attachments/ACS012_54k_Tile-able_Box_Injected_Rocket_Crafter_D123.litematic): MC 1.21.11, Size 9x7x12 blocks
+- [ACS012_ACS012_54k_Tile-able_Box_Injected_Rocket_Crafter_D1_v.1.1.litematic](attachments/ACS012_ACS012_54k_Tile-able_Box_Injected_Rocket_Crafter_D1_v.1.1.litematic): MC 1.21.11, Size 3x7x11 blocks
+- [ACS012_ACS012_54k_Tile-able_Box_Injected_Rocket_Crafter_D2_v1.1.litematic](attachments/ACS012_ACS012_54k_Tile-able_Box_Injected_Rocket_Crafter_D2_v1.1.litematic): MC 1.21.11, Size 3x7x11 blocks
+- [ACS012_ACS012_54k_Tile-able_Box_Injected_Rocket_Crafter_D3_v1.1.litematic](attachments/ACS012_ACS012_54k_Tile-able_Box_Injected_Rocket_Crafter_D3_v1.1.litematic): MC 1.21.11, Size 3x7x12 blocks
+- [ACS012_ACS012_54k_Tile-able_Box_Injected_Rocket_Crafter_D123_v1.1.litematic](attachments/ACS012_ACS012_54k_Tile-able_Box_Injected_Rocket_Crafter_D123_v1.1.litematic): MC 1.21.11, Size 9x7x12 blocks
